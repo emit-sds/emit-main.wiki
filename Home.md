@@ -1,0 +1,3 @@
+Welcome to the emit-main wiki.  To understand how this repository is linked to the rest of the emit-sds repositories, please see [the repository guide](https://github.com/emit-sds/emit-main/wiki/Repository-Guide).
+
+The purpose of emit-main is to manage the overall emit workflow, including [file naming conventions](https://github.com/emit-sds/emit-main/wiki/File-Naming-Conventions), [versioning](https://github.com/emit-sds/emit-main/wiki/Versioning), [environments](https://github.com/emit-sds/emit-main/wiki/Environments), and [computational distribution](https://github.com/emit-sds/emit-main/wiki/Compute-Management).
